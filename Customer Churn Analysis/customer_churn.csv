@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,MonthlyCharges,Tenure,InternetService,SupportCalls,ContractType,Churn
+1001,22,Female,500,12,Fiber,1,Monthly,No
+1002,35,Male,700,5,DSL,3,Monthly,Yes
+1003,45,Female,1200,24,Fiber,0,Yearly,No
+1004,30,Male,650,3,DSL,5,Monthly,Yes
+1005,27,Female,800,18,Fiber,1,Yearly,No
+1006,50,Male,1500,2,Fiber,6,Monthly,Yes
+1007,29,Female,900,15,DSL,2,Monthly,No
+1008,40,Male,1100,1,Fiber,7,Monthly,Yes
+1009,33,Female,750,20,DSL,1,Yearly,No
+1010,26,Male,600,4,Fiber,4,Monthly,Yes
